@@ -22,3 +22,6 @@ week6/mlartifacts/
 /practicals/week7/detection/colonies_annotation/obj_train_data/*
 !/practicals/week7/detection/colonies_annotation/obj_train_data/604.jpg
 !/practicals/week7/detection/colonies_annotation/obj_train_data/604.txt
+
+*.pt
+*.parquet
