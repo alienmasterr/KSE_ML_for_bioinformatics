@@ -1,4 +1,4 @@
-path: C:/Users/alkha/OneDrive - SMART business/Documents/uni/mlinbio/KSE_ML_for_bioinformatics/practicals/week7/detection/colonies_annotation/ultralytics_ready
+path: /Users/alina/Documents/Alina/education/kse/year4/term1/ml in bio/KSE_ML_for_bioinformatics/practicals/week7/detection/colonies_annotation/ultralytics_ready
 train: images/train
 val: images/val
 names:
