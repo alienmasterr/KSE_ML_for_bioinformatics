@@ -257,7 +257,11 @@ def main():
     )
     set_seed(args.seed)
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    device = torch.device(
+    "cuda" if torch.cuda.is_available()
+    else "mps" if torch.backends.mps.is_available()
+    else "cpu"
+)
 
     train, val, test = load_splits(args.data_path, args.hpa_path)
     tokenizer = AutoTokenizer.from_pretrained(args.model_name)
